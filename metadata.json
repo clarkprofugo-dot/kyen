@@ -1,0 +1,6 @@
+{
+  "name": "ANTHONY — Personal AI Assistant",
+  "description": "Futuristic JARVIS-inspired personal AI assistant with voice interaction, multilingual English/Filipino/Taglish intelligence, persistent memory, tasks, utilities, and creator integrations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
